@@ -8,7 +8,7 @@ const DB_HOST = "selene.unicauca.edu.co"; // O IP del servidor MongoDB
 const DB_PORT = "8004"; // Puerto en el que corre MongoDB
 const DB_NAME = "appdb"; // Nombre de la base de datos
 
-const mongoURI = `mongodb://localhost:28017/appdb`;
+const mongoURI = `mongodb://admin:password123@localhost:28017/appdb?authSource=admin`;
 export const connectDB = async () => {
     try {
         await mongoose.connect(mongoURI);
